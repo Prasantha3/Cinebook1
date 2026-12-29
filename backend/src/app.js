@@ -21,6 +21,9 @@ app.get("/api/health", (_req, res) => {
 app.use("/api/auth", authRoutes);
 app.use("/api/users", userRoutes);
 app.use("/api/reports", reportRoutes);
+app.use("/api/halls", require("./routes/halls"));
+app.use("/api/showtimes", require("./routes/showtimes"));
+app.use("/api/notifications", require("./routes/notifications"));
 
 app.use((err, _req, res, _next) => {
   console.error(err);
